@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Modo Content Scheduler
  * Description: Bloki treści wyświetlane tylko w wybranych datach — shortcode, podgląd w panelu i czyszczenie cache.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: multicolor-rgb
  * Author URI: https://ko-fi.com/multicolorplugins
  * Plugin URI: https://github.com/ModoCMS-Plugins/plugin-modo-content-scheduler
@@ -15,7 +15,7 @@
 declare(strict_types=1);
 
 if (!defined('MODO_SCHED_VERSION')) {
-    define('MODO_SCHED_VERSION', '1.0.0');
+    define('MODO_SCHED_VERSION', '1.0.1');
     define('MODO_SCHED_ID', 'modo-content-scheduler');
     define('MODO_SCHED_DIR', __DIR__);
 }
@@ -115,6 +115,7 @@ if (!class_exists('ModoSched')) {
                 return;
             }
             self::$booted = true;
+            ModoSched_Repo::ensureTables();
 
             if (function_exists('register_plugin')) {
                 register_plugin(

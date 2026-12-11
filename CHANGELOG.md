@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 – 2026-12-11
+
+- Ensure the schedule table exists on frontend requests, not only after opening the admin screen.
+
 ## 1.0.0 – 2026-12-11
 
 - First public release.
