@@ -1,0 +1,27 @@
+{
+  "id": "modo-content-scheduler",
+  "name": "Modo Content Scheduler",
+  "version": "1.0.0",
+  "author": "multicolor-rgb",
+  "author_url": "https://ko-fi.com/multicolorplugins",
+  "plugin_url": "https://github.com/ModoCMS-Plugins/plugin-modo-content-scheduler",
+  "donate_url": "https://ko-fi.com/multicolorplugins",
+  "entry": "modo-content-scheduler.php",
+  "license": "MIT",
+  "description": "Bloki treści wyświetlane tylko w wybranych datach — shortcode, podgląd w panelu i czyszczenie cache.",
+  "description_en": "Content blocks shown only between selected dates — shortcode, admin preview and cache purge.",
+  "languages": ["pl", "en"],
+  "tags": ["content", "scheduler", "campaigns", "shortcodes"],
+  "credits": [
+    {
+      "name": "DisplayOnDate",
+      "author": "risingisland",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-DisplayOnDate",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    }
+  ],
+  "requires": {
+    "php": ">=8.0",
+    "modo": ">=3.0"
+  }
+}
